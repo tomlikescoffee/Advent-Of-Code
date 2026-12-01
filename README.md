@@ -15,6 +15,7 @@ This repository contains my solutions for:
 |[2023](https://github.com/Thunder2103/Advent-Of-Code/tree/main/2023)  | Day 11              | Python                  |   
 |[2024](https://github.com/Thunder2103/Advent-Of-Code/tree/main/2024)  | Day 11              | Python                  |  
 |[2025](https://github.com/Thunder2103/Advent-Of-Code/tree/main/2025)  | Day 8               | Python                  |  
+|[2026](https://github.com/Thunder2103/Advent-Of-Code/tree/main/2026)  | Day 1               | Python                  |  
 
 ## Running Solutions: 
 
