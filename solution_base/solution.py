@@ -7,7 +7,7 @@ from functools import wraps
 from pathlib import Path
 from typing import Any
 
-MS_PRECISION = 2
+MS_PRECISION = 3
 
 def time_solution(solution_func) -> None:
     @wraps(solution_func)

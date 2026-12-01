@@ -1,0 +1,11 @@
+# Advent Of Code 2026
+
+The Year Of Living On My Own For The First Time...
+
+| Day:                       | Stars:           |
+| -------------------------- | ---------------- | 
+|[1.](/2026/code/day_1.py)   | :star: :star:    |
+|                            |                  |
+
+
+Back to: [README.md](../README.md)
