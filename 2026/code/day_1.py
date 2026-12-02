@@ -11,14 +11,15 @@ class DayOne(Solution):
         
         container_id_to_total = {}
         for container_id in puzzle_input: 
-
             if container_id not in container_id_to_total: 
                 container_id_to_total[container_id] = 1 
             else: container_id_to_total[container_id] += 1
 
-        sorted_container_ids = [k for k, _ in sorted(container_id_to_total.items(), 
-                                                  key=lambda item: item[1], reverse= not sort_ascending)]
-
+        sorted_container_ids = [ 
+            k for k, _ in sorted(container_id_to_total.items(), 
+                                 key=lambda kv: kv[1], 
+                                 reverse=not sort_ascending)
+            ]
         return math.prod(sorted_container_ids[0:self.num_ids_to_check])
 
     def task_one(self) -> int: 
