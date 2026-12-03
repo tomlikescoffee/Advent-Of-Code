@@ -6,6 +6,7 @@ class Day$day(Solution):
         super().__init__()
 
     def task_one(self) -> int: return 0
+    
     def task_two(self) -> int: return 0
         
 if __name__ == "__main__": 

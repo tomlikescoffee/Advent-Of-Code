@@ -39,6 +39,7 @@ class DayTwo(Solution):
         for colour_instruction in colour_instructions: 
             colour_index = self.colour_to_position[current_colour]
             i, next_colour_found = 0, False 
+            # NOTE: Can calculate distance walked here rather than creating a rearranged sequence
             while(i < len(self.colour_array) and not next_colour_found):
                 colour_to_check = self.colour_array[(colour_index - i) % len(self.colour_array)]
                 if colour_to_frequency[colour_to_check]: 
