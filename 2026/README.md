@@ -7,6 +7,7 @@ The Year Of Living On My Own For The First Time...
 |[1.](/2026/code/day_1.py)   | :star: :star:    |
 |[2.](/2026/code/day_2.py)   | :star: :star:    |
 |[3.](/2026/code/day_3.py)   | :star: :star:    |
+|[4.](/2026/code/day_4.py)   | :star: :star:    |
 |                            |                  |
 
 
