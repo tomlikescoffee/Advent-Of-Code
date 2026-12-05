@@ -90,15 +90,11 @@ class DayFive(Solution):
             for button in self.buttons: 
                 operation = self.button_to_operation[button]["operation"]
                 operands = self.button_to_operation[button]["operands"]
-
-                new_displayed_value = operation(node_value, *operands)
-                new_node = new_displayed_value, node_level + 1
                 
-                if node_level + 1 < 3: 
-                    node_queue.append(new_node) 
-
-                if new_node not in nodes:
-                    nodes.add(new_node)
+                new_node = (operation(node_value, *operands), node_level + 1)
+                
+                if node_level + 1 < 3: node_queue.append(new_node) 
+                if new_node not in nodes: nodes.add(new_node)
 
         total = 0
         for (node_value, node_level) in nodes: 
@@ -107,27 +103,25 @@ class DayFive(Solution):
 
     def task_two(self) -> int:
         distinct_numbers = set()
-        root = (0, 0)
-        
+        root = (0, 0)        
         node_queue = [root]
-        nodes = set(node_queue)
         
         while(node_queue): 
             (node_value, node_level) = node_queue.pop() 
             for button in self.buttons: 
                 operation = self.button_to_operation[button]["operation"]
                 operands = self.button_to_operation[button]["operands"]
-
+                
                 new_displayed_value = operation(node_value, *operands)
-       
+    
                 if self.get_number_digits(new_displayed_value) <= 4 and new_displayed_value not in distinct_numbers: 
-                    node_queue.append((new_displayed_value, node_value + 1)) 
+                    node_queue.append((new_displayed_value, node_level + 1)) 
                     distinct_numbers.add(new_displayed_value)
+        
         return sum(distinct_numbers)
         
 if __name__ == "__main__": 
     s = DayFive() 
     print(f"Part 1: {s.task_one()}")
     print(f"Part 2: {s.task_two()}") 
-    print(s.get_execution_times())
     
